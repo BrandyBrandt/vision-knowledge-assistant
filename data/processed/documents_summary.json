@@ -1,0 +1,22 @@
+{
+  "source_items": 27,
+  "documents_created": 174,
+  "topics": [
+    "amd",
+    "cataract",
+    "device-classification",
+    "device-events",
+    "device-recalls",
+    "diabetic-retinopathy",
+    "dry-eye",
+    "glaucoma",
+    "overview"
+  ],
+  "document_kinds": [
+    "clinical_trial",
+    "device_classification",
+    "device_event",
+    "device_recall",
+    "knowledge_page"
+  ]
+}

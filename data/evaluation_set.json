@@ -1,0 +1,37 @@
+[
+  {
+    "id": "glaucoma_treatment",
+    "query": "What are the main treatment options for glaucoma?",
+    "expected_topics": ["glaucoma"],
+    "expected_publishers": ["National Eye Institute"],
+    "expected_terms": ["eye drops", "laser", "surgery"]
+  },
+  {
+    "id": "dry_eye_diagnosis",
+    "query": "How do doctors test for dry eye?",
+    "expected_topics": ["dry-eye"],
+    "expected_publishers": ["National Eye Institute"],
+    "expected_terms": ["slit lamp", "Schirmer", "tear"]
+  },
+  {
+    "id": "wet_amd_treatment",
+    "query": "How is wet AMD treated?",
+    "expected_topics": ["amd"],
+    "expected_publishers": ["National Eye Institute"],
+    "expected_terms": ["anti-VEGF", "photodynamic", "PDT"]
+  },
+  {
+    "id": "glaucoma_medicine_side_effects",
+    "query": "What are side effects of glaucoma medicines?",
+    "expected_topics": ["glaucoma"],
+    "expected_publishers": ["National Eye Institute"],
+    "expected_terms": ["stinging", "redness", "breathing"]
+  },
+  {
+    "id": "device_recalls",
+    "query": "Show ophthalmic device recalls.",
+    "expected_topics": ["device-recalls"],
+    "expected_publishers": ["openFDA"],
+    "expected_terms": ["recall", "classification", "firm"]
+  }
+]

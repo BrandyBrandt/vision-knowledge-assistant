@@ -1,0 +1,191 @@
+[
+  {
+    "id": "nei_glaucoma_overview",
+    "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma",
+    "topic": "glaucoma",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_glaucoma_types",
+    "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/glaucoma/types-glaucoma",
+    "topic": "glaucoma",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_glaucoma_medicines",
+    "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma/glaucoma-medicines",
+    "topic": "glaucoma",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_glaucoma_laser_treatment",
+    "url": "https://www.nei.nih.gov/index.php/eye-health-information/eye-conditions-and-diseases/glaucoma/treatment",
+    "topic": "glaucoma",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_glaucoma_surgery",
+    "url": "https://www.nei.nih.gov/index.php/learn-about-eye-health/eye-conditions-and-diseases/glaucoma/glaucoma-surgery",
+    "topic": "glaucoma",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_glaucoma_booklet",
+    "url": "https://www.nei.nih.gov/learn-about-eye-health/outreach-resources/outreach-materials/glaucoma-what-you-should-know",
+    "topic": "glaucoma",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_cataract_overview",
+    "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/cataracts",
+    "topic": "cataract",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_cataract_types",
+    "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/cataracts/types-cataract",
+    "topic": "cataract",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_cataract_booklet",
+    "url": "https://www.nei.nih.gov/learn-about-eye-health/outreach-resources/outreach-materials/cataract-what-you-should-know",
+    "topic": "cataract",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_cataract_surgery",
+    "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/cataracts/cataract-surgery",
+    "topic": "cataract",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_amd_overview",
+    "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration",
+    "topic": "amd",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_amd_booklet",
+    "url": "https://www.nei.nih.gov/learn-about-eye-health/outreach-resources/outreach-materials/age-related-macular-degeneration-what-you-should-know",
+    "topic": "amd",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_amd_factsheet",
+    "url": "https://www.nei.nih.gov/learn-about-eye-health/outreach-resources/outreach-materials/dont-lose-sight-age-related-macular-degeneration-0",
+    "topic": "amd",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_amd_wet_treatments",
+    "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration/treatments-wet-amd-advanced-neovascular-amd",
+    "topic": "amd",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_dry_eye_overview",
+    "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/dry-eye",
+    "topic": "dry-eye",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_dry_eye_testing",
+    "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/dry-eye/testing-dry-eye",
+    "topic": "dry-eye",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_aging_eye",
+    "url": "https://www.nei.nih.gov/about/education-and-outreach/outreach-materials/aging-eye",
+    "topic": "overview",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_diabetic_retinopathy_overview",
+    "url": "https://www.nei.nih.gov/health/diabetic",
+    "topic": "diabetic-retinopathy",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_diabetic_retinopathy_booklet",
+    "url": "https://www.nei.nih.gov/learn-about-eye-health/outreach-resources/outreach-materials/diabetic-retinopathy-what-you-should-know",
+    "topic": "diabetic-retinopathy",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "nei_diabetic_eye_disease_resources",
+    "url": "https://www.nei.nih.gov/about/education-and-outreach/diabetic-eye-disease-resources",
+    "topic": "diabetic-retinopathy",
+    "source_type": "html",
+    "publisher": "National Eye Institute"
+  },
+  {
+    "id": "clinicaltrials_ophthalmology_glaucoma_1",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT00293761",
+    "topic": "glaucoma",
+    "source_type": "json",
+    "publisher": "ClinicalTrials.gov"
+  },
+  {
+    "id": "clinicaltrials_ophthalmology_glaucoma_2",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT00333125",
+    "topic": "glaucoma",
+    "source_type": "json",
+    "publisher": "ClinicalTrials.gov"
+  },
+  {
+    "id": "clinicaltrials_ophthalmology_dry_eye_1",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT01382225",
+    "topic": "dry-eye",
+    "source_type": "json",
+    "publisher": "ClinicalTrials.gov"
+  },
+  {
+    "id": "clinicaltrials_ophthalmology_dry_eye_2",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT02380248",
+    "topic": "dry-eye",
+    "source_type": "json",
+    "publisher": "ClinicalTrials.gov"
+  },
+  {
+    "id": "openfda_ophthalmic_device_events",
+    "url": "https://api.fda.gov/device/event.json?search=device.generic_name:ophthalmic&limit=50",
+    "topic": "device-events",
+    "source_type": "json",
+    "publisher": "openFDA"
+  },
+  {
+    "id": "openfda_ophthalmic_device_recalls",
+    "url": "https://api.fda.gov/device/recall.json?search=product_description:ophthalmic&limit=50",
+    "topic": "device-recalls",
+    "source_type": "json",
+    "publisher": "openFDA"
+  },
+  {
+    "id": "openfda_ophthalmic_device_classification",
+    "url": "https://api.fda.gov/device/classification.json?search=medical_specialty_description:ophthalmic&limit=50",
+    "topic": "device-classification",
+    "source_type": "json",
+    "publisher": "openFDA"
+  }
+]

@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.pyc
+.env
+data/evaluation_results_*.json
+data/processed/dense_embeddings_minilm.npy
+data/processed/dense_embeddings_minilm.meta.json
